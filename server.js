@@ -29,6 +29,11 @@ const publicFiles = new Map([
   ["/index.html", "index.html"],
   ["/styles.css", "styles.css"],
   ["/script.js", "script.js"],
+  ["/robots.txt", "robots.txt"],
+  ["/greenhouse/", "greenhouse/index.html"],
+  ["/greenhouse/index.html", "greenhouse/index.html"],
+  ["/greenhouse/style.css", "greenhouse/style.css"],
+  ["/greenhouse/app.js", "greenhouse/app.js"],
 ]);
 
 function sendJson(res, status, body) {
@@ -182,6 +187,14 @@ function staticFileFor(urlPath) {
       return null;
     }
     return path.join(root, "assets", name);
+  }
+
+  if (urlPath.startsWith("/greenhouse/assets/")) {
+    const name = urlPath.slice("/greenhouse/assets/".length);
+    if (!name || name.startsWith(".") || name.includes("/") || name.includes("\\")) {
+      return null;
+    }
+    return path.join(root, "greenhouse", "assets", name);
   }
 
   // Keep the original single-page fallback for extensionless paths.

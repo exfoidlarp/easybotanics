@@ -26,8 +26,9 @@ jobs:
       - name: Build static site
         run: |
           mkdir -p _site
-          cp index.html styles.css script.js CNAME _site/
+          cp index.html styles.css script.js CNAME robots.txt _site/
           cp -r assets _site/
+          cp -r greenhouse _site/greenhouse
 
       - uses: actions/configure-pages@v5
 
