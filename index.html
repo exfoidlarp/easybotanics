@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Easy Botanics — C1.5 Nourisher</title>
+  <meta name="description" content="C1.5 Nourisher is a countertop cloning pod. One cutting becomes a whole new plant — no seeds, no soil, no guesswork." />
+  <meta name="theme-color" content="#0c1a11" />
+  <meta property="og:title" content="Easy Botanics — C1.5 Nourisher" />
+  <meta property="og:description" content="One cutting. Infinite plants. A countertop cloning pod for asexual propagation — no seeds, no soil, no guesswork." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://easybotanics.hs.vc/" />
+  <link rel="canonical" href="https://easybotanics.hs.vc/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c6f36b'/%3E%3Cpath d='M25 6C13 6 7 13 7 21c0 3 2 5 5 5 8 0 13-8 13-20Z' fill='%230c1a11'/%3E%3Cpath d='M9 26c3-7 8-12 14-16' stroke='%23c6f36b' stroke-width='1.4' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <a class="brand" href="#top" aria-label="Easy Botanics home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M26 5C13 5 6 13 6 21.5c0 3.3 2.2 5.5 5.5 5.5 8.5 0 14.5-9 14.5-22Z" fill="currentColor"/>
+          <path d="M8.5 27C11 19.5 16 13.5 22.5 9.5" stroke="#0c1a11" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-word">easy botanics</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main">
+      <a href="#pod">The pod</a>
+      <a href="#how">How it works</a>
+      <a href="#app">App</a>
+      <a href="#specs">Specs</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a class="btn btn-small btn-quiet nav-cta" href="#reserve">
+      <span>Reserve C1.5</span>
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+    <a href="#pod">The pod</a>
+    <a href="#how">How it works</a>
+    <a href="#app">App</a>
+    <a href="#specs">Specs</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-lime" href="#reserve">Reserve C1.5</a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> C1.5 Nourisher · Now reserving</p>
+        <h1 class="hero-title">
+          <span class="line"><span>One cutting.</span></span>
+          <span class="line"><span><em>Infinite</em> plants.</span></span>
+        </h1>
+        <p class="lede">A countertop cloning pod that gives every cutting the light, mist and nutrients to become a whole new plant. No seeds. No soil. No guesswork.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="#reserve">
+            <span>Reserve yours</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#how">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 10 12" fill="currentColor"><path d="M0 0v12l10-6z"/></svg></span>
+            See how it works
+          </a>
+        </div>
+
+        <dl class="hero-stats">
+          <div><dt>Cuttings in</dt><dd>1</dd></div>
+          <div><dt>Plants out</dt><dd>1</dd></div>
+          <div><dt>Seeds needed</dt><dd>0</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-stage">
+        <div class="pod-wrap">
+          <div class="pod">
+            <span class="pod-edge" aria-hidden="true"></span>
+
+            <div class="pod-chamber">
+              <span class="grow-light" aria-hidden="true"></span>
+
+              <div class="cutting" aria-hidden="true">
+                <svg viewBox="0 0 130 210" fill="none">
+                  <defs>
+                    <linearGradient id="leafA" x1="30" y1="40" x2="90" y2="110" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#d6f88d"/><stop offset=".55" stop-color="#8fd25b"/><stop offset="1" stop-color="#397e46"/>
+                    </linearGradient>
+                    <linearGradient id="leafB" x1="50" y1="90" x2="110" y2="160" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#b7eb72"/><stop offset="1" stop-color="#2c6b3e"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M64 196c-2-34-1-62 2-86 2-18 6-33 12-46" stroke="#7cbf5b" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M67 112c-3 10-2 20 0 29" stroke="#5c9e47" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M66 127c-8 4-15 3-21-2" stroke="#5c9e47" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M64 145c7 3 13 1 18-5" stroke="#5c9e47" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M68 55C43 55 27 39 26 14c25-1 45 15 48 36 1 4-2 5-6 5Z" fill="url(#leafA)"/>
+                  <path d="M65 59c-9-17-20-29-35-39" stroke="#e7ffc0" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>
+                  <path d="M52 46c-4-8-5-16-4-24M44 37c-6-1-11-4-15-8" stroke="#e7ffc0" stroke-opacity=".35" stroke-width=".9"/>
+                  <path d="M73 102c25-3 43-19 46-44-24-2-45 14-49 37-1 5 1 7 3 7Z" fill="url(#leafB)"/>
+                  <path d="M77 97c10-15 21-26 34-34" stroke="#eaffc4" stroke-opacity=".45" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M62 148c19 3 34-5 40-20-18-5-34 3-41 15-2 3 0 5 1 5Z" fill="url(#leafB)" opacity=".9"/>
+                  <path d="M68 146c8-8 16-14 26-17" stroke="#eaffc4" stroke-opacity=".35" stroke-width="1"/>
+                  <ellipse cx="64" cy="74" rx="3" ry="5" fill="#bdeb7f" opacity=".8"/>
+                </svg>
+              </div>
+
+              <div class="water" aria-hidden="true"><span></span></div>
+              <span class="chamber-tag">Clone chamber 01</span>
+              <span class="chamber-screw cs-1" aria-hidden="true"></span>
+              <span class="chamber-screw cs-2" aria-hidden="true"></span>
+              <span class="chamber-screw cs-3" aria-hidden="true"></span>
+              <span class="chamber-screw cs-4" aria-hidden="true"></span>
+            </div>
+
+            <div class="pod-base">
+              <div class="base-brand">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 5C13 5 6 13 6 21.5c0 3.3 2.2 5.5 5.5 5.5 8.5 0 14.5-9 14.5-22Z" fill="currentColor"/></svg>
+                <span>C1.5</span>
+              </div>
+              <div class="base-readout"><b>92</b><span>% RH</span></div>
+              <div class="base-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span class="led" aria-hidden="true"></span>
+            </div>
+
+            <span class="vent vent-1" aria-hidden="true"></span>
+            <span class="vent vent-2" aria-hidden="true"></span>
+            <span class="vent vent-3" aria-hidden="true"></span>
+            <span class="usb" aria-hidden="true"></span>
+          </div>
+          <div class="pod-shadow" aria-hidden="true"></div>
+        </div>
+        <p class="pod-caption"><span>C1.5</span> Rooting chamber · Prototype 01</p>
+      </div>
+
+      <div class="hero-foot">
+        <span>Scroll to grow</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span>London, UK</span>
+      </div>
+    </section>
+
+    <!-- ============ CREDENTIAL STRIP ============ -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>Asexual propagation</span>
+        <span>Soil-free</span>
+        <span>No seeds</span>
+        <span>Built to be repaired</span>
+      </div>
+    </div>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto section" id="pod">
+      <div class="section-label reveal"><span>01</span> The idea</div>
+
+      <div class="manifesto-grid">
+        <div class="manifesto-copy">
+          <h2 class="h2 reveal">Plants already know<br />how to <em>copy themselves.</em></h2>
+          <p class="body-lg reveal" data-delay="1">We just gave them a better room. A single node can become a whole new plant — no seed, no pollination, no waiting for spring. C1.5 recreates the warm, humid air of a greenhouse nursery, then holds it perfect, hour after hour.</p>
+          <p class="body reveal" data-delay="2">It is asexual propagation, made quiet and small enough for your kitchen shelf. The cutting does the growing. The pod does the remembering.</p>
+
+          <div class="manifesto-stats reveal" data-delay="3">
+            <div><strong>1</strong><span>cutting in</span></div>
+            <div><strong>1</strong><span>plant out</span></div>
+            <div><strong>0</strong><span>seeds needed</span></div>
+          </div>
+        </div>
+
+        <div class="manifesto-visual reveal" data-delay="2">
+          <figure class="photo photo-tall">
+            <img src="assets/1518531933037-91b2f5f229cc.jpg" alt="Dense green leaves of a mature houseplant" loading="lazy" />
+            <figcaption>One cutting. A whole plant.</figcaption>
+          </figure>
+          <figure class="photo photo-small">
+            <img src="assets/1501004318641-b39e6451bec6.jpg" alt="A rubber plant with broad green leaves, ready to take a cutting" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+
+      <div class="root-draw reveal" aria-hidden="true">
+        <svg viewBox="0 0 1200 220" fill="none" preserveAspectRatio="none">
+          <path class="root-path" d="M0 30h120c40 0 60 26 60 70v20c0 44 22 70 62 70h116c40 0 62-26 62-70V70c0-44 22-70 62-70h126c40 0 62 26 62 70v50c0 44 22 70 62 70h116c40 0 62-26 62-70V60c0-44 22-70 62-70h120" stroke="#2f6b45" stroke-width="1.5" stroke-dasharray="6 10"/>
+          <path class="root-path-2" d="M0 190h120c40 0 60-26 60-70v-8c0-44 22-70 62-70h116c40 0 62 26 62 70v38c0 44 22 70 62 70h126c40 0 62-26 62-70V60c0-44 22-70 62-70h116c40 0 62 26 62 70v60c0 44 22 70 62 70h120" stroke="#8fce4f" stroke-width="1.2" stroke-dasharray="2 14" opacity=".6"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ INSIDE THE POD ============ -->
+    <section class="inside section-dark" id="inside">
+      <div class="inside-inner">
+        <div class="inside-head">
+          <div class="section-label light reveal"><span>02</span> Inside the pod</div>
+          <h2 class="h2 light reveal">Small square.<br /><em>Serious nursery.</em></h2>
+        </div>
+
+        <div class="inside-layout">
+          <div class="inside-stage">
+            <div class="inside-sticky">
+              <div class="mini-pod">
+                <div class="mini-frame">
+                  <div class="mini-chamber">
+                    <span class="mini-light"></span>
+                    <div class="mini-cut">
+                      <svg viewBox="0 0 100 160" fill="none">
+                        <path d="M50 150c-1-26 0-46 2-62 2-14 5-26 9-36" stroke="#7cbf5b" stroke-width="2"/>
+                        <path d="M55 66C36 66 24 54 23 35c19-1 34 11 37 27 1 3-1 4-5 4Z" fill="#8fd25b"/>
+                        <path d="M58 104c19-2 33-14 35-33-18-2-33 10-37 27-1 4 0 6 2 6Z" fill="#5da353"/>
+                        <path d="M51 129c-13 2-24-3-29-14 13-4 25 1 30 11 1 2 0 3-1 3Z" fill="#3f8449"/>
+                      </svg>
+                    </div>
+                    <div class="mini-water"><span></span></div>
+                    <span class="mini-tag">C1.5</span>
+                  </div>
+                  <div class="mini-base">
+                    <span class="mini-brand">easy botanics</span>
+                    <span class="mini-dots"><i></i><i></i><i></i></span>
+                    <span class="mini-led"></span>
+                  </div>
+                </div>
+              </div>
+              <p class="stage-note">180 × 180 × 210 mm<br />1.2 kg · 6 W</p>
+            </div>
+          </div>
+
+          <ol class="inside-points">
+            <li class="inside-point is-active" data-point="1">
+              <span class="point-num">01</span>
+              <div>
+                <h3>Humidified dome</h3>
+                <p>A sealed, breathable chamber holds 90%+ humidity so leaves never dry out while roots are forming below.</p>
+              </div>
+            </li>
+            <li class="inside-point" data-point="2">
+              <span class="point-num">02</span>
+              <div>
+                <h3>Nutrient mist</h3>
+                <p>An ultrasonic mister feeds the root zone every twenty minutes. Fine enough to breathe, wet enough to drink.</p>
+              </div>
+            </li>
+            <li class="inside-point" data-point="3">
+              <span class="point-num">03</span>
+              <div>
+                <h3>Full-spectrum light</h3>
+                <p>Twelve hours on, twelve off. Tuned for vegetative growth, so cuttings build roots instead of reaching for a window.</p>
+              </div>
+            </li>
+            <li class="inside-point" data-point="4">
+              <span class="point-num">04</span>
+              <div>
+                <h3>Still air, moving water</h3>
+                <p>Passive airflow keeps mould away. The reservoir stays oxygenated without a pump you can hear from the next room.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features section" id="features">
+      <div class="features-head">
+        <div>
+          <div class="section-label reveal"><span>03</span> Why it works</div>
+          <h2 class="h2 reveal">Less fuss.<br /><em>More roots.</em></h2>
+        </div>
+        <div class="features-nav reveal">
+          <button class="circle-btn" data-scroll-prev aria-label="Previous feature">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4 3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="circle-btn" data-scroll-next aria-label="Next feature">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="feature-track" data-feature-track>
+        <article class="feature-card">
+          <div class="feature-top"><span>01</span><span class="feature-tag">Exact copies</span></div>
+          <div class="feature-art art-clone" aria-hidden="true">
+            <span class="clone-leaf l1"></span><span class="clone-leaf l2"></span><span class="clone-leaf l3"></span>
+            <span class="clone-ring"></span>
+          </div>
+          <h3>Clones what seeds can’t</h3>
+          <p>Variegation, fruit cultivars, that one monstera you love. C1.5 keeps the plant exactly as it was — because it is the plant.</p>
+        </article>
+
+        <article class="feature-card feature-card-dark">
+          <div class="feature-top"><span>02</span><span class="feature-tag">No rot</span></div>
+          <div class="feature-art art-mist" aria-hidden="true">
+            <span class="mist-line m1"></span><span class="mist-line m2"></span><span class="mist-line m3"></span>
+            <span class="mist-drop d1"></span><span class="mist-drop d2"></span><span class="mist-drop d3"></span>
+          </div>
+          <h3>Roots, not rot</h3>
+          <p>Mist keeps the cut oxygenated and never waterlogged. No soggy stems, no grey mould, no “why does it smell like that?”</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top"><span>03</span><span class="feature-tag">Three weeks</span></div>
+          <div class="feature-art art-water" aria-hidden="true">
+            <span class="water-arc w1"></span><span class="water-arc w2"></span><span class="water-arc w3"></span>
+            <span class="water-fill"></span>
+          </div>
+          <h3>Three weeks off-grid</h3>
+          <p>A 1.5-litre reservoir means you can leave for a long weekend — or three — and come back to roots, not regrets.</p>
+        </article>
+
+        <article class="feature-card feature-card-lime">
+          <div class="feature-top"><span>04</span><span class="feature-tag">Quiet</span></div>
+          <div class="feature-art art-quiet" aria-hidden="true">
+            <span class="quiet-bar q1"></span><span class="quiet-bar q2"></span><span class="quiet-bar q3"></span><span class="quiet-bar q4"></span><span class="quiet-bar q5"></span>
+            <span class="quiet-dot">38</span><span class="quiet-unit">dB</span>
+          </div>
+          <h3>Quieter than a whisper</h3>
+          <p>At 38 decibels it disappears into the room. The mist runs, the light cycles, and you forget it is there until it works.</p>
+        </article>
+
+        <article class="feature-card feature-card-outline">
+          <div class="feature-top"><span>05</span><span class="feature-tag">Repairable</span></div>
+          <div class="feature-art art-repair" aria-hidden="true">
+            <span class="repair-box"><i></i><i></i><i></i></span>
+            <span class="repair-plus">+</span>
+          </div>
+          <h3>Made to be opened</h3>
+          <p>The mister, lamp and lid are replaceable parts, not glued-in secrets. Four screws and a spare, and it keeps growing.</p>
+        </article>
+      </div>
+
+      <div class="feature-progress reveal"><span data-feature-progress></span></div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="how section" id="how">
+      <div class="how-head">
+        <div class="section-label reveal"><span>04</span> How it works</div>
+        <h2 class="h2 reveal">Cut. Click.<br /><em>Clone.</em></h2>
+        <p class="body-lg reveal" data-delay="1">Three steps, ten seconds, one very patient square.</p>
+      </div>
+
+      <div class="how-steps">
+        <article class="how-step reveal">
+          <span class="step-num">→ 01</span>
+          <div class="step-art">
+            <svg viewBox="0 0 200 160" fill="none" aria-hidden="true">
+              <path d="M103 146V52c0-18 8-30 22-38" stroke="#2f6b45" stroke-width="1.6"/>
+              <path d="M108 94c20-2 36-15 40-34-20-3-37 10-42 30-1 4 0 5 2 4Z" fill="#c6f36b" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M100 122c-18-1-31-12-34-28 18-3 32 8 36 25 1 3 0 4-2 3Z" fill="#8fce4f" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M101 64c-14-4-22-14-23-28 14 0 25 9 28 23 1 3 0 4-5 5Z" fill="#c6f36b" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M74 118 58 138M84 108l-16 20" stroke="#0c1a11" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="52" cy="131" r="3" fill="#0c1a11"/><circle cx="64" cy="145" r="3" fill="#0c1a11"/>
+              <path d="M68 146c8 6 18 8 28 7" stroke="#2f6b45" stroke-width=".8" stroke-dasharray="2 4"/>
+            </svg>
+          </div>
+          <h3>Take a cutting</h3>
+          <p>Snip 10–15 cm below a node with clean scissors. One leaf is plenty. The node is where the roots will come from.</p>
+        </article>
+
+        <article class="how-step reveal" data-delay="1">
+          <span class="step-num">→ 02</span>
+          <div class="step-art">
+            <svg viewBox="0 0 200 160" fill="none" aria-hidden="true">
+              <rect x="55" y="42" width="90" height="90" rx="12" stroke="#0c1a11" stroke-width="1.4"/>
+              <rect x="63" y="50" width="74" height="52" rx="7" fill="#dff7ad" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M100 100v-40c0-7 3-12 9-15" stroke="#2f6b45" stroke-width="1.4"/>
+              <path d="M105 73c10 0 18-7 20-17-10-1-18 5-21 14 0 2 0 3 1 3Z" fill="#8fce4f"/>
+              <rect x="63" y="103" width="74" height="20" rx="4" fill="#c6f36b" stroke="#0c1a11" stroke-width=".8"/>
+              <circle cx="128" cy="113" r="2.5" fill="#0c1a11"/>
+              <path d="M40 150h120" stroke="#2f6b45" stroke-width=".8" stroke-dasharray="2 5"/>
+              <path d="M154 40c8 3 13 9 15 17" stroke="#2f6b45" stroke-width=".8" stroke-dasharray="2 4"/>
+            </svg>
+          </div>
+          <h3>Click it in</h3>
+          <p>Drop the cutting into the clone collar, fill the reservoir to the line, and tap the light. That is the whole setup.</p>
+        </article>
+
+        <article class="how-step reveal" data-delay="2">
+          <span class="step-num">→ 03</span>
+          <div class="step-art">
+            <svg viewBox="0 0 200 160" fill="none" aria-hidden="true">
+              <path d="M100 30v66" stroke="#2f6b45" stroke-width="1.6"/>
+              <path d="M99 54c-18-2-30-13-32-30 18-1 31 10 34 27 1 3 0 3-2 3Z" fill="#c6f36b" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M101 82c18-1 30-12 33-28-18-2-31 9-35 25-1 3 0 3 2 3Z" fill="#8fce4f" stroke="#0c1a11" stroke-width=".8"/>
+              <path d="M100 96c-12 14-18 30-18 48M100 96c12 14 18 30 18 48M100 96v48M100 96c-4 16-4 32 0 48M100 96c4 16 4 32 0 48" stroke="#0c1a11" stroke-width="1.1" stroke-linecap="round"/>
+              <path d="M88 116c-8 1-14-1-18-7M82 132c-8 2-15 0-20-6M112 116c8 1 14-1 18-7M118 132c8 2 15 0 20-6" stroke="#0c1a11" stroke-width=".9" stroke-linecap="round"/>
+              <circle cx="72" cy="136" r="2" fill="#8fce4f"/><circle cx="128" cy="140" r="2" fill="#8fce4f"/><circle cx="94" cy="148" r="2" fill="#8fce4f"/>
+            </svg>
+          </div>
+          <h3>Wait for roots</h3>
+          <p>Seven to fourteen days later, lift the lid. White roots mean a new plant — ready for soil, or for another round.</p>
+        </article>
+      </div>
+
+      <div class="plant-chips reveal" aria-label="Plants that clone easily">
+        <span class="chips-label">Good first clones</span>
+        <span>Pothos</span><span>Monstera</span><span>Philodendron</span><span>Begonia</span><span>Mint</span><span>Basil</span><span>Lavender</span><span>+ 34 more</span>
+      </div>
+    </section>
+
+    <!-- ============ COMPANION APP ============ -->
+    <section class="app-demo section" id="app">
+      <div class="app-demo-copy">
+        <div class="section-label reveal"><span>05</span> The companion</div>
+        <h2 class="h2 reveal">The pod works alone.<br /><em>The app is the window.</em></h2>
+        <p class="body-lg reveal" data-delay="1">Check in from the sofa. C1.5 runs its own light and mist cycle; the optional app shows what the pod is doing and how close the roots have come. No account, no subscription.</p>
+
+        <ul class="app-points">
+          <li class="reveal" data-delay="2">
+            <span>01</span>
+            <div>
+              <strong>Live conditions</strong>
+              <p>Humidity, temperature and reservoir level, updated as the pod works.</p>
+            </div>
+          </li>
+          <li class="reveal" data-delay="3">
+            <span>02</span>
+            <div>
+              <strong>Every cutting in one place</strong>
+              <p>What is rooting, what is nearly ready, and what to pot next.</p>
+            </div>
+          </li>
+          <li class="reveal" data-delay="4">
+            <span>03</span>
+            <div>
+              <strong>A schedule you can leave alone</strong>
+              <p>Light and mist defaults tuned per plant. Change them only if you want to.</p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="app-demo-foot reveal" data-delay="5"><span class="app-demo-dot" aria-hidden="true"></span> Optional, not required. The pod keeps working with your phone in another room.</p>
+      </div>
+
+      <div class="app-demo-stage reveal" data-delay="1">
+        <div class="app-phone">
+          <div class="app-screen" data-app-screen>
+            <div class="app-statusbar">
+              <span>07:42</span>
+              <span class="app-status-icons" aria-hidden="true">
+                <svg viewBox="0 0 20 12" fill="none"><path d="M2 8.5V6M6 8.5V4M10 8.5V2.5M14 8.5V1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <svg viewBox="0 0 22 12" fill="none"><rect x="1" y="2.5" width="17" height="7" rx="2" stroke="currentColor"/><rect x="3" y="4.5" width="11" height="3" rx="1" fill="currentColor"/><path d="M20 5v2" stroke="currentColor" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+
+            <div class="app-head">
+              <div>
+                <p>Kitchen shelf</p>
+                <strong>Pod 01</strong>
+              </div>
+              <span class="app-online"><i aria-hidden="true"></i>Live</span>
+            </div>
+
+            <div class="app-panels">
+              <div class="app-panel is-active" id="app-today" role="tabpanel" aria-labelledby="tab-today">
+                <div class="app-day">
+                  <div>
+                    <span class="app-kicker">Golden pothos · cutting 04</span>
+                    <strong class="app-day-num">Day 06</strong>
+                  </div>
+                  <span class="app-stage">Rooting</span>
+                </div>
+
+                <div class="app-growth">
+                  <div class="app-growth-head"><span>Root development</span><b>64%</b></div>
+                  <div class="app-track"><span style="width:64%"></span><i style="left:64%"></i></div>
+                  <div class="app-growth-foot"><span>Day 1</span><span>Ready around day 11</span></div>
+                </div>
+
+                <div class="app-metrics">
+                  <div><span>Humidity</span><strong data-humidity><b>92</b><i>%</i></strong></div>
+                  <div><span>Temp</span><strong>21.4<i>°C</i></strong></div>
+                  <div><span>Tank</span><strong data-tank><b>68</b><i>%</i></strong></div>
+                </div>
+
+                <div class="app-log"><i aria-hidden="true"></i><span data-light-state>Light on · 06:00–18:00</span></div>
+
+                <button class="app-action" type="button" data-mist>
+                  <span>Mist now</span>
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5c2.5 3 4 5.1 4 7.1a4 4 0 0 1-8 0c0-2 1.5-4.1 4-7.1Z" stroke="currentColor" stroke-width="1.4"/><path d="M6.4 9.6c.2.9.8 1.4 1.6 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+
+              <div class="app-panel" id="app-plants" role="tabpanel" aria-labelledby="tab-plants" hidden>
+                <div class="app-list-head"><span>3 cuttings</span><span>All healthy</span></div>
+                <ul class="app-plant-list">
+                  <li>
+                    <span class="app-plant-dot is-lime" aria-hidden="true"></span>
+                    <div><strong>Monstera</strong><span>Day 11 · roots forming</span></div>
+                    <b>78%</b>
+                  </li>
+                  <li>
+                    <span class="app-plant-dot is-leaf" aria-hidden="true"></span>
+                    <div><strong>Golden pothos</strong><span>Day 06 · rooting</span></div>
+                    <b>64%</b>
+                  </li>
+                  <li>
+                    <span class="app-plant-dot is-muted" aria-hidden="true"></span>
+                    <div><strong>Sweet basil</strong><span>Day 02 · settling in</span></div>
+                    <b>21%</b>
+                  </li>
+                </ul>
+                <p class="app-hint">Each collar holds one cutting. The pod handles the rest.</p>
+              </div>
+
+              <div class="app-panel" id="app-schedule" role="tabpanel" aria-labelledby="tab-schedule" hidden>
+                <div class="app-list-head"><span>Schedule</span><span>Default</span></div>
+                <div class="app-row">
+                  <div><strong>Grow light</strong><span>12 h on · 06:00–18:00</span></div>
+                  <button class="app-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Grow light" data-toggle="Grow light"><span></span></button>
+                </div>
+                <div class="app-row">
+                  <div><strong>Nutrient mist</strong><span>Every 20 minutes · 8 sec</span></div>
+                  <button class="app-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Nutrient mist" data-toggle="Nutrient mist"><span></span></button>
+                </div>
+                <div class="app-row">
+                  <div><strong>Reservoir</strong><span>1.5 L · refill in about 12 days</span></div>
+                  <div class="app-mini-tank"><span data-tank-fill style="width:68%"></span></div>
+                </div>
+                <div class="app-row">
+                  <div><strong>Quiet hours</strong><span>22:00–06:00 · light dimmed</span></div>
+                  <button class="app-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Quiet hours" data-toggle="Quiet hours"><span></span></button>
+                </div>
+                <p class="app-hint">Defaults are tuned per plant. Change them only if you want to.</p>
+              </div>
+            </div>
+
+            <div class="app-toast" data-app-toast role="status" aria-live="polite"></div>
+
+            <div class="app-tabs" role="tablist" aria-label="App sections">
+              <button class="app-tab is-active" type="button" role="tab" id="tab-today" aria-controls="app-today" aria-selected="true">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="3.2" stroke="currentColor" stroke-width="1.4"/><path d="M9 1.8v2M9 14.2v2M1.8 9h2M14.2 9h2M3.9 3.9l1.4 1.4M12.7 12.7l1.4 1.4M14.1 3.9l-1.4 1.4M5.3 12.7l-1.4 1.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                Today
+              </button>
+              <button class="app-tab" type="button" role="tab" id="tab-plants" aria-controls="app-plants" aria-selected="false" tabindex="-1">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 15V8.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9 9C5.5 9 3.5 6.8 3.5 3.5 6.8 3.5 9 5.6 9 9Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M9 11.5c3 0 5-2 5-5-3 0-5 2-5 5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+                Plants
+              </button>
+              <button class="app-tab" type="button" role="tab" id="tab-schedule" aria-controls="app-schedule" aria-selected="false" tabindex="-1">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M9 5.5V9l2.4 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                Schedule
+              </button>
+            </div>
+          </div>
+        </div>
+        <span class="app-demo-tag">Interactive demo · fictional readings</span>
+      </div>
+    </section>
+
+    <!-- ============ SPECS / PROOF ============ -->
+    <section class="proof section-dark" id="specs">
+      <div class="proof-head">
+        <div class="section-label light reveal"><span>06</span> Specifications</div>
+        <h2 class="h2 light reveal">The numbers<br /><em>take root.</em></h2>
+      </div>
+
+      <div class="proof-grid">
+        <div class="proof-stat reveal">
+          <span class="proof-value"><b>1.5</b><i>litres</i></span>
+          <p>reservoir. Refill every few weeks, not every morning.</p>
+        </div>
+        <div class="proof-stat reveal" data-delay="1">
+          <span class="proof-value"><b>12/12</b><i>hours</i></span>
+          <p>light, then dark. The pod keeps the schedule on its own.</p>
+        </div>
+        <div class="proof-stat reveal" data-delay="2">
+          <span class="proof-value"><b>0</b><i>soil</i></span>
+          <p>roots form in humid air and mist, not in a bag of potting mix.</p>
+        </div>
+        <div class="proof-stat reveal" data-delay="3">
+          <span class="proof-value"><b>1</b><i>button</i></span>
+          <p>fill, click, wait. The cutting does the rest.</p>
+        </div>
+      </div>
+
+      <div class="quote-block reveal">
+        <blockquote>
+          “The cutting does the growing. The pod does the remembering.”
+        </blockquote>
+        <div class="quote-meta">
+          <div><strong>Easy Botanics</strong><span>Product principle</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVE ============ -->
+    <section class="reserve" id="reserve">
+      <div class="reserve-inner">
+        <div class="reserve-copy">
+          <div class="section-label reveal"><span>07</span> The first run</div>
+          <h2 class="h2 reveal">The first square<br />that <em>grows.</em></h2>
+          <p class="body-lg reveal" data-delay="1">C1.5 Nourisher ships as one box with everything you need to start cloning. Reserve now for the 2026 first run.</p>
+
+          <ul class="reserve-list reveal" data-delay="2">
+            <li><span>01</span> C1.5 Nourisher pod</li>
+            <li><span>02</span> Ultrasonic mister + 1.5 L reservoir</li>
+            <li><span>03</span> 250 ml starter nutrient</li>
+            <li><span>04</span> Ten reusable clone collars</li>
+            <li><span>05</span> Repair-first design</li>
+          </ul>
+
+          <div class="reserve-price reveal" data-delay="3">
+            <div><strong>Free to reserve</strong><span>No payment today · First run notification by email</span></div>
+            <span class="price-tag">First run 2026</span>
+          </div>
+        </div>
+
+        <div class="reserve-card reveal" data-delay="2">
+          <div class="reserve-card-top">
+            <div class="reserve-badge">C1.5</div>
+            <span>Reserve your pod</span>
+            <span class="stock-dot">First run</span>
+          </div>
+
+          <div class="reserve-mini" aria-hidden="true">
+            <div class="reserve-mini-pod">
+              <div class="reserve-mini-lid"><span></span></div>
+              <div class="reserve-mini-body">
+                <span class="reserve-mini-brand">C1.5</span>
+                <span class="reserve-mini-led"></span>
+              </div>
+            </div>
+          </div>
+
+          <form class="reserve-form" data-reserve-form>
+            <label for="email">Email for your reservation</label>
+            <div class="field">
+              <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+              <button class="btn btn-dark" type="submit">
+                <span>Reserve</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <input class="reserve-hp" id="website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <p class="form-note" data-form-note role="status" aria-live="polite">No payment today. We’ll email before the first batch.</p>
+          </form>
+
+          <div class="reserve-card-foot">
+            <span>Free to reserve</span><span>Repair-first</span><span>One box, ten clones</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="faq-head">
+        <div class="section-label reveal"><span>08</span> Questions</div>
+        <h2 class="h2 reveal">Good things<br /><em>to ask.</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal" open>
+          <summary><span>What exactly does C1.5 do?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>It keeps a cut piece of a plant alive and happy long enough for it to grow its own roots. You take a cutting, place it in the pod, and the C1.5 controls humidity, mist, light and airflow until the cutting becomes a genetically identical new plant.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="1">
+          <summary><span>Which plants can I clone?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Most soft-stem houseplants, herbs and tropicals: pothos, monstera, philodendron, begonia, mint, basil and lavender all clone readily. Woody and slow-growing plants work too, but they take longer. The starter guide covers the easiest ones first.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="2">
+          <summary><span>Do I need to add nutrients?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Only the starter nutrient that comes in the box — one capful per reservoir. Cuttings root best on a light feed; too much and they sulk. A small bottle goes a long way.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="3">
+          <summary><span>How often do I refill it?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Every few weeks for a single cutting, more often with a full pod. The front LED turns amber when the reservoir is low. There is no filter to change and no pump to clean.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="4">
+          <summary><span>Will it make noise or light up my room?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>The mister is quiet enough to disappear into the room. The grow light is a soft, warm white, and the twelve-hour cycle can run while you sleep. It is a nursery, not a nightclub.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="5">
+          <summary><span>What if it stops working?</span></summary>
+          <div class="faq-body"><p>The mister, light bar and lid are user-replaceable. If something fails, we repair or replace it. If you break it yourself, we’ll still send the part at cost.</p></div>
+        </details>
+        <details class="faq-item reveal" data-delay="6">
+          <summary><span>Is it really soil-free?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Completely. The cutting roots in humid air and mist, so there is no soil, no potting mix and no mess. Once roots are a few centimetres long, you can pot the clone in whatever you like — or keep cloning it in the pod.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final">
+      <div class="final-inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Ready when you are</p>
+        <h2 class="final-title reveal">
+          <span>Press start.</span>
+          <span><em>Grow more.</em></span>
+        </h2>
+        <a class="btn btn-lime btn-big reveal" data-delay="1" href="#reserve">
+          <span>Reserve C1.5</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="final-note reveal" data-delay="2">No payment today. We’ll email before the first batch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M26 5C13 5 6 13 6 21.5c0 3.3 2.2 5.5 5.5 5.5 8.5 0 14.5-9 14.5-22Z" fill="currentColor"/>
+              <path d="M8.5 27C11 19.5 16 13.5 22.5 9.5" stroke="#0c1a11" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-word">easy botanics</span>
+        </a>
+        <p>Small tools for making more plants.<br />London, UK.</p>
+        <a class="footer-mail" href="mailto:hello@easybotanics.co">hello@easybotanics.co</a>
+      </div>
+
+      <div class="footer-links">
+        <div><h4>Product</h4><a href="#pod">The pod</a><a href="#features">Features</a><a href="#app">App</a><a href="#specs">Specs</a><a href="#reserve">Reserve</a></div>
+        <div><h4>Company</h4><a href="#faq">FAQ</a><a href="#top">Journal</a><a href="#top">Repairs</a><a href="#top">Contact</a></div>
+        <div><h4>Elsewhere</h4><a href="#top">Instagram ↗</a><a href="#top">YouTube ↗</a><a href="#top">Are.na ↗</a><a href="#top">Newsletter</a></div>
+      </div>
+    </div>
+
+    <div class="footer-word" aria-hidden="true">EASY BOTANICS</div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Easy Botanics. Grown, not manufactured.</span>
+      <div><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Accessibility</a></div>
+      <span class="footer-made">Made with roots under the nails.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
