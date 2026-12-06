@@ -1,0 +1,10 @@
+# GitHub Pages publishes this repository from the main branch. Keep development
+# files out of the published site; the greenhouse is served from greenhouse/.
+exclude:
+  - .github
+  - .gitignore
+  - _config.yml
+  - LICENSE
+  - README.md
+  - package.json
+  - server.js

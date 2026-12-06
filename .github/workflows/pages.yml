@@ -23,20 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Restore GitHub Actions Pages source
-        if: contains(github.event.head_commit.message, '[fix-pages-source]')
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          curl -sS -X PUT \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            https://api.github.com/repos/${{ github.repository }}/pages \
-            -d '{"build_type":"workflow","cname":"easybotanics.hs.vc","https_enforced":true}' | tee pages.json
-          grep -q '"build_type": "workflow"' pages.json
-
       - name: Build static site
         run: |
           mkdir -p _site
@@ -52,25 +38,3 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Recheck custom domain
-        if: contains(github.event.head_commit.message, '[recheck-domain]')
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          api="https://api.github.com/repos/${{ github.repository }}/pages"
-          echo "Removing the domain to force a fresh DNS check"
-          curl -sS -X PUT \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "$api" -d '{"cname":null}' || true
-          sleep 5
-          echo "Re-adding easybotanics.hs.vc"
-          curl -sS -X PUT \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "$api" -d '{"cname":"easybotanics.hs.vc","https_enforced":true}' | tee pages.json
-          grep -q '"cname": "easybotanics.hs.vc"' pages.json
