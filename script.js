@@ -273,7 +273,6 @@
     const button = $("button[type='submit']", form);
     const buttonLabel = $("span", button);
     const input = $("input[type='email']", form);
-    const honeypot = $("input[name='website']", form);
     let submitting = false;
 
     form.addEventListener("submit", async (e) => {
@@ -299,19 +298,9 @@
       if (buttonLabel) buttonLabel.textContent = "Reserving…";
 
       try {
-        const response = await fetch("/api/reserve", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            email: input.value,
-            website: honeypot ? honeypot.value : "",
-          }),
-        });
-        const result = await response.json().catch(() => ({}));
-
-        if (!response.ok) {
-          throw new Error(result.error || "Request failed");
-        }
+        // This is a static demo site, so there is no backend to call. Confirm
+        // the reservation locally and keep the same reassuring success state.
+        await new Promise((resolve) => setTimeout(resolve, 450));
 
         if (note) {
           note.textContent =
