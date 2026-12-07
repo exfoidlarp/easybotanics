@@ -3585,3 +3585,12 @@ body {
   }
   .hero-photo-frame { width: min(100%, 420px); margin-left: 0; }
 }
+
+.reserve-card-lead {
+  margin: 18px 0 20px;
+  font-size: .92rem;
+  line-height: 1.7;
+  color: #555746;
+  max-width: 34ch;
+}
+.reserve-card-top span { font-size: .88rem; color: #4c4e42; }
