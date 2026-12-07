@@ -1,6 +1,6 @@
-# Easy Botanics — C1.5 Nourisher
+# Easy Botanicals
 
-Single-page product site. No build step, no dependencies.
+A single-page Year 9 geography project about soil, seeds and food insecurity. No build step, no framework, no product launch.
 
 ```sh
 npm start
@@ -11,33 +11,19 @@ node server.js
 Open http://localhost:3000
 
 Files:
-- `index.html` — page, including the interactive companion-app demo (`#app`)
-- `styles.css` — layout, product render, phone UI, motion
-- `script.js` — reveals, scroller, FAQ, reserve form, menu, app demo state
-- `server.js` — static file server and reservation endpoint
-- `assets/` — local botanical photography
+- `index.html` — the project page
+- `styles.css` — paper, photos and layout
+- `script.js` — menu and the demo seed-pack form
+- `server.js` — small static server for local preview
+- `assets/` — local photography from Unsplash
+- `greenhouse/` — built, unlisted Plot 14 greenhouse model (its own separate project)
 
-## Reservations
+## The form
 
-The reserve form posts to `POST /api/reserve` and stores each address in
-`data/reservations.jsonl` with a timestamp. The file and its directory are
-created with owner-only permissions. Submitting the same address twice is
-ignored.
+The seed-pack form is a front-end demo. It confirms locally and does not post anywhere, so it works on static hosting and from `file://`.
 
-Read the list with:
+`server.js` still has a local `/api/reserve` endpoint for old experiments, but the page no longer calls it. The reservation file is never exposed as a static file.
 
-```sh
-cat data/reservations.jsonl
-```
+## Deployment
 
-Set `RESERVATIONS_FILE` to store the list elsewhere, and `PORT` to change the
-listen port. The server never exposes `data/`, `server.js` or `package.json`
-as static files.
-
-The form needs `server.js`; a static-only host will not accept reservations.
-For `easybotanics.hs.vc`, terminate HTTPS in front of this process and forward
-requests to its `PORT`. The reservation list is not emailed automatically.
-
-The app demo remains front-end only: tabs, mist action and schedule switches
-run on local state with fictional readings. Nothing from the app is sent
-anywhere.
+GitHub Pages publishes the repository. `_config.yml` keeps development files out of the public site. The greenhouse is deliberately unlisted: no links, `noindex`, and a `robots.txt` disallow.

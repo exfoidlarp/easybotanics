@@ -29488,7 +29488,7 @@ void main() {
       box(bench, [0.09, 0.46, 0.42], materials.timberDark, [x, 0.23, 0]);
       box(bench, [0.08, 0.42, 0.08], materials.timberDark, [x, 0.66, -0.2], [-0.16, 0, 0]);
     }
-    bench.position.set(-4.35, 0, 3.35);
+    bench.position.set(-5.15, 0, 3.55);
     bench.rotation.y = 0.18;
     group.add(bench);
     const board = new Group();
@@ -29919,7 +29919,7 @@ void main() {
     box3(group, [0.05, 0.85, 0.05], materials.timberDark, [0.2, 0.43, 0]);
     box3(group, [0.18, 0.2, 0.4], materials.canvas, [0, 1, 0.2]);
     box3(group, [0.18, 0.2, 0.4], materials.canvas, [0, 1, 0.6]);
-    group.position.set(-1.05, 0, 1.5);
+    group.position.set(2.7, 0, 0.45);
     return group;
   }
   function growLight(materials) {
@@ -31093,8 +31093,8 @@ void main() {
     <header class="hud-brand">
       <span class="brand-mark" aria-hidden="true"></span>
       <div>
-        <h1>Easy Botanics <em>Greenhouse</em></h1>
-        <p>Food security, grown locally</p>
+        <h1>Plot 14 <em>Greenhouse</em></h1>
+        <p>A small food-growing study</p>
       </div>
     </header>
 
@@ -31627,7 +31627,7 @@ void main() {
     }
     if (!dataUrl) return false;
     const link = document.createElement("a");
-    link.download = `easybotanics-greenhouse-${preset}.png`;
+    link.download = `plot-14-greenhouse-${preset}.png`;
     link.href = dataUrl;
     link.click();
     return true;
