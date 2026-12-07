@@ -1,4 +1,4 @@
-/* Easy Botanicals — a Year 9 project, not a startup */
+/* Easy Botanicals — a small growing project, not a startup */
 
 :root {
   --paper: #f4ecd9;
@@ -220,7 +220,6 @@ h1 em, h2 em {
   font-family: var(--hand);
   font-size: 17px;
   color: var(--soil);
-  transform: rotate(-1.2deg);
   display: inline-block;
   margin: 18px 0 0;
 }
@@ -273,22 +272,10 @@ h1 em, h2 em {
 .snap {
   position: relative;
   margin: 0;
-  padding: 11px 11px 12px;
+  padding: 10px 10px 12px;
   background: var(--card);
-  border: 2px solid var(--ink);
-  box-shadow: 8px 8px 0 rgba(43, 39, 32, 0.22);
-}
-
-.snap::before {
-  content: "";
-  position: absolute;
-  top: -13px;
-  left: 50%;
-  width: 96px;
-  height: 26px;
-  transform: translateX(-50%) rotate(-2deg);
-  background: rgba(201, 146, 47, 0.38);
-  border: 1px solid rgba(43, 39, 32, 0.18);
+  border: 1px solid var(--ink);
+  box-shadow: 4px 4px 0 rgba(43, 39, 32, 0.14);
 }
 
 .snap img {
@@ -307,12 +294,10 @@ h1 em, h2 em {
   color: var(--soil);
 }
 
-.snap-hero {
-  transform: rotate(1.8deg);
-}
+.snap-hero { max-width: 100%; }
 
-.tilt-left { transform: rotate(-1.6deg); }
-.tilt-right { transform: rotate(1.6deg); }
+.tilt-left,
+.tilt-right { max-width: 100%; }
 
 /* ---------- strip ---------- */
 
@@ -331,7 +316,7 @@ h1 em, h2 em {
 }
 
 .strip span::before {
-  content: "✳";
+  content: "·";
   margin-right: 8px;
   color: #d9e8b8;
 }
@@ -355,41 +340,6 @@ h1 em, h2 em {
   max-width: 1120px;
   margin-left: auto;
   margin-right: auto;
-}
-
-.two-col {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(24px, 5vw, 60px);
-  align-items: start;
-}
-
-.plain-cards {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.plain-cards li {
-  padding: 15px 17px;
-  background: var(--card);
-  border: 2px solid var(--ink);
-  border-left-width: 8px;
-  border-radius: 3px;
-}
-
-.plain-cards strong {
-  display: block;
-  font-family: var(--serif);
-  font-size: 20px;
-}
-
-.plain-cards span {
-  font-size: 15px;
-  color: var(--ink-soft);
 }
 
 .split {
@@ -439,9 +389,8 @@ h1 em, h2 em {
   margin: 24px 0 0;
   padding: 16px 18px;
   background: #f8ecc7;
-  border: 2px solid var(--ink);
+  border: 1px solid var(--ink);
   border-radius: 3px;
-  transform: rotate(-0.6deg);
   font-size: 15px;
 }
 
@@ -610,9 +559,8 @@ h1 em, h2 em {
   padding: 22px;
   background: var(--paper);
   color: var(--ink);
-  border: 2px solid var(--ink);
-  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.28);
-  transform: rotate(0.8deg);
+  border: 1px solid var(--ink);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.18);
 }
 
 .join-form label {
@@ -727,7 +675,6 @@ h1 em, h2 em {
   .menu-toggle { display: block; }
 
   .hero,
-  .two-col,
   .split,
   .split-reverse,
   .join {

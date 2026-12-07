@@ -1,6 +1,6 @@
 # Easy Botanicals
 
-A single-page Year 9 geography project about soil, seeds and food insecurity. No build step, no framework, no product launch.
+A single-page growing project about soil, seeds and the things that actually come up. No build step, no framework, no product launch.
 
 ```sh
 npm start
