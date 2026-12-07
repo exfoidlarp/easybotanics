@@ -2,7 +2,7 @@
   "name": "easy-botanics-c1-5",
   "version": "1.0.0",
   "private": true,
-  "description": "Easy Botanics — C1.5 Nourisher landing page",
+  "description": "Easy Botanicals — a Year 9 soil, seeds and food project",
   "scripts": {
     "start": "node server.js"
   }
