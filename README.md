@@ -1,6 +1,8 @@
 # Easy Botanicals
 
-A clean single-page product site for the **C1.5 Nourisher**, a small countertop seed raiser that uses real soil and real seeds. No build step, no framework, no food-insecurity content.
+The C1.5 Nourisher product site. A countertop seed raiser that uses real soil and real seeds.
+
+No build step, no framework, no external requests. Fonts, imagery and icons are local.
 
 ```sh
 npm start
@@ -11,16 +13,16 @@ node server.js
 Open http://localhost:3000
 
 Files:
-- `index.html` — product page: idea, how it works, seeds, contents and specs
-- `styles.css` — clean paper styling
-- `script.js` — menu and the demo reservation form
+- `index.html` — product page: idea, how it works, app demo, specs, reserve and FAQ
+- `styles.css` — layout, product render, phone UI, motion, embedded fonts
+- `script.js` — navigation, reveals, product interactions, app demo, reservation form
 - `server.js` — small static server for local preview
-- `assets/` — local photography from Unsplash
-- `greenhouse/` — built, unlisted Plot 14 greenhouse model (its own separate project)
+- `assets/` — local photography and fonts
+- `greenhouse/` — built, unlisted Plot 14 greenhouse model, a separate project
 
-## The form
+## The reservation form
 
-The reservation form is a front-end demo. It confirms locally and does not post anywhere, so it works on static hosting and from `file://`.
+The form is a front-end demo. It confirms locally and does not post anywhere, so it works on static hosting and from `file://`.
 
 ## Deployment
 
