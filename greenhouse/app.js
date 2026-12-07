@@ -31199,7 +31199,7 @@ void main() {
     </section>
 
     <div class="hud-status" role="status" aria-live="polite"></div>
-    <p class="hud-hint">Drag to orbit \xB7 scroll to zoom \xB7 click a label</p>
+    <p class="hud-hint">Drag to look around \xB7 scroll to zoom \xB7 click a label</p>
   `;
     const $ = (selector) => root.querySelector(selector);
     const card = $(".hud-card");
