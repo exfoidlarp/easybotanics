@@ -42,7 +42,7 @@
     });
   }
 
-  /* ---------- seed pack form (static demo) ---------- */
+  /* ---------- reservation form (static demo) ---------- */
   const form = $("[data-reserve-form]");
   if (form) {
     const note = $("[data-form-note]", form);
@@ -71,14 +71,14 @@
       }
       if (buttonLabel) buttonLabel.textContent = "Sending…";
 
-      // Static school project: there is no server, so confirm it here.
+      // Static product page: there is no server, so confirm it here.
       await new Promise((resolve) => setTimeout(resolve, 450));
 
       if (note) {
-        note.textContent = "Thanks. I will email you when the seed packs are ready.";
+        note.textContent = "You're on the list. I will email you before the first run.";
         note.classList.add("success");
       }
-      if (buttonLabel) buttonLabel.textContent = "Sent";
+      if (buttonLabel) buttonLabel.textContent = "Reserved";
       form.reset();
     });
   }
