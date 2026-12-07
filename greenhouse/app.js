@@ -30535,22 +30535,38 @@ void main() {
     return setTimeOfDay({ ...state, season }, state.hour);
   }
   function weatherScenario(state, scenario) {
-    const next = { ...state, soilMoisture: [...state.soilMoisture] };
+    let next = { ...state, soilMoisture: [...state.soilMoisture] };
     if (scenario === "hot") {
       next.season = "summer";
       next.hour = 14;
       next.rainfallMmPerHour = 0;
+      next.ventOpen = 0.85;
+      next = setSeason(setTimeOfDay(next, 14), "summer");
+      next.insideTempC = 31.5;
+      next.outsideTempC = 29;
+      next.batteryWh = Math.max(next.batteryWh, 920);
     } else if (scenario === "cold") {
       next.season = "winter";
       next.hour = 3;
       next.rainfallMmPerHour = 0;
+      next.ventOpen = 0.05;
+      next = setSeason(setTimeOfDay(next, 3), "winter");
+      next.insideTempC = 6.5;
+      next.outsideTempC = 1.5;
+      next.batteryWh = Math.min(next.batteryWh, 320);
     } else if (scenario === "dry") {
-      next.tankLitres = Math.min(next.tankLitres, 120);
-      next.soilMoisture = next.soilMoisture.map(() => 0.28);
       next.rainfallMmPerHour = 0;
+      next.tankLitres = Math.min(next.tankLitres, 120);
+      next.soilMoisture = next.soilMoisture.map(() => 0.22);
+      next.irrigationTodayL = 0;
+      next = setTimeOfDay(next, next.hour);
     } else if (scenario === "rain") {
-      next.rainfallMmPerHour = 3;
+      next.season = state.season === "winter" ? "spring" : state.season;
       next.hour = 11;
+      next.rainfallMmPerHour = 3.2;
+      next.tankLitres = Math.min(TANK_CAPACITY_L, Math.max(next.tankLitres, 420));
+      next.soilMoisture = next.soilMoisture.map((value) => Math.max(value, 0.52));
+      next = setSeason(setTimeOfDay(next, next.hour), next.season);
     }
     return next;
   }
@@ -30673,9 +30689,10 @@ void main() {
     return {
       update(state, dt, { flows = false, reducedMotion = false } = {}) {
         const tank = tankFillFraction(state);
-        const rain = Math.min(1, (state.rainfallMmPerHour || 0) / 4 + tank * 0.25);
+        const rainfall = state.rainfallMmPerHour || 0;
+        const rain = Math.min(1, rainfall / 4 + tank * 0.25);
         const step = reducedMotion ? 0 : dt;
-        roofToButt.update(step, 0.42, flows && rain > 0.05, rain);
+        roofToButt.update(step, 0.42, (flows || rainfall > 0.1) && rain > 0.05, rain);
         buttToBeds.update(step, 0.3, flows && tank > 0.05, Math.max(0.3, tank));
         gauge.scale.y = Math.max(0.04, tank);
         gauge.position.y = 0.2 + 1.05 * gauge.scale.y / 2;
@@ -31659,7 +31676,26 @@ void main() {
     console.error("WebGL unavailable", error);
   }
   if (renderer) {
-    let countSceneMeshes = function(target) {
+    let applyAtmosphere = function(simState) {
+      const hour = simState.hour;
+      const rain = Math.min(1, (simState.rainfallMmPerHour || 0) / 3);
+      const day = 1 - Math.min(1, Math.abs(hour - 13) / 8);
+      const night = hour < 6 || hour > 20 ? 1 : 0;
+      const cold = simState.season === "winter" ? 0.25 : 0;
+      const sky = new Color().setHSL(0.58 - cold * 0.08, 0.18 - rain * 0.08, 0.82 - night * 0.45 - rain * 0.15 + day * 0.04);
+      scene.background.copy(sky);
+      scene.fog.color.copy(sky);
+      scene.fog.near = 24 - rain * 4;
+      scene.fog.far = 56 - rain * 14;
+      hemi.intensity = 0.7 + day * 0.85 - night * 0.25 - rain * 0.2;
+      hemi.color.setHSL(0.58, 0.15, 0.75 - night * 0.35);
+      hemi.groundColor.setHSL(0.25, 0.18, 0.22 - night * 0.1);
+      sun.intensity = Math.max(0.15, (0.25 + day * 2.7) * (1 - rain * 0.45));
+      sun.color.setHSL(0.11 - cold * 0.02, 0.35 - rain * 0.2, 0.92);
+      const a = hour / 24 * Math.PI * 2;
+      sun.position.set(Math.cos(a) * 10, 6 + Math.max(0.5, Math.sin((hour - 6) / 12 * Math.PI)) * 10, 7);
+      renderer.toneMappingExposure = 0.85 + day * 0.28 - night * 0.12 - rain * 0.1;
+    }, countSceneMeshes = function(target) {
       let count = 0;
       target.traverse((node) => {
         if (node.isMesh) count += 1;
@@ -31871,6 +31907,7 @@ void main() {
       cameraRig.update(dt);
       systems.setReducedMotion(reduceMotion.matches);
       systems.update(state, dt);
+      applyAtmosphere(state);
       if (greenhouse.parts.vents) {
         const angle = ventAngle(state);
         for (const vent of greenhouse.parts.vents) {
