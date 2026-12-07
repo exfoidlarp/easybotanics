@@ -566,3 +566,18 @@ a:focus-visible {
   .hud-modes button { padding: 8px 10px; font-size: 11px; }
   .hud-actions button { padding: 8px 10px; }
 }
+
+/* extra human pass */
+body, html { background: #dce5d4; }
+#stage { background: #dce5d4; }
+.hud-brand, .hud-modes, .hud-actions button, .hud-legend, .hud-card, .hud-sim, .hud-food, .hud-assumptions, .hud-reset, .hud-status {
+  box-shadow: none;
+  border-color: rgba(42,52,38,.28);
+}
+.hud-brand h1, .hud-card h2, .hud-food h2, .hud-assumptions h2 { font-family: Georgia, "Times New Roman", serif; }
+.hud-modes { border-radius: 6px; }
+.hud-modes button.active { background: #4f6a3b; }
+.hud-actions button.primary { background: #4f6a3b; border-color: #4f6a3b; }
+.legend-title { color: #5d6658; font-weight: 700; }
+.hotspot-label { border-radius: 10px; box-shadow: none; }
+.hud-hint { color: rgba(42,52,38,.7); }
